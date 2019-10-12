@@ -1,23 +1,25 @@
-/jobs help
-- List the help page
+# List of all available user commands.
 
-/jobs list
-- View a list of all available jobs that can be learned.
+## /jobs help
+* List the help page
 
-/jobs jobname
-- List the Basic informations in the chat.
+## /jobs list
+* View a list of all available jobs that can be learned.
 
-/jobs info jobname
-- View the detailed informations of the job.
+## /jobs jobname
+* List the Basic informations in the chat.
 
-/jobs join jobname
-- Learn the job to get money on do thing in the job
+## /jobs info jobname
+* View the detailed informations of the job.
 
-/jobs leave jobname
-- Leave the job, you can't more money with this job.
+## /jobs join jobname
+* Learn the job to get money on do thing in the job
 
-/jobs hide jobname
-- Hides all incoming single payments from job
+## /jobs leave jobname
+* Leave the job, you can't more money with this job.
 
-/jobs show jobname
-- Shows all imcoming single payments from job
+## /jobs hide jobname
+* Hides all incoming single payments from job
+
+## /jobs show jobname
+* Shows all imcoming single payments from job
