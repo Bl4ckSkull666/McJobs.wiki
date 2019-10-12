@@ -1,0 +1,6 @@
+= Building of the Enchantment list for Jobs:
+
+  ENCHANTMENT_NAME_IN_SPIGOT:
+    'STAGE_NUMBER_OF_ENCHANT': 'NAME_IN_JOBS_TIER_LIST'
+
+That's all. The File will be created if not exist and will be build by all Enchants inside of the server.
