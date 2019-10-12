@@ -1,4 +1,4 @@
-= Building of the Potion list for Jobs:
+* Building of the Potion list for Jobs:
 
   POTION_NAME_IN_JOBS_TIER_LIST:
     type: THE_TYPE_OF_POTION ( [all PotionType's you can see here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html) )
