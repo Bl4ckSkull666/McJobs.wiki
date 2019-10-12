@@ -1,7 +1,7 @@
 = Building of the Potion list for Jobs:
 
   POTION_NAME_IN_JOBS_TIER_LIST:
-    type: THE_TYPE_OF_POTION ( [all PotionType's you can see here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html) )
+    type: THE_TYPE_OF_POTION
     extended: true/false <--- Is the Potion extended? true = yes / false = no
     upgraded: true/false <--- Is the Potion upgraded? true = yes / false = no
     order: NUMBER <--- This means the brewing order. Water is 0, next is 1 and again. How more Ingredients it have, so higher is the order.
@@ -11,152 +11,155 @@
 
  
 
-Default "potions.yml" file:
-
-water:
+== Default "potions.yml" file:
+  water:
     type: water
     extended: false
     upgraded: false
     order: 0
     result:
-        SULPHUR: splash_water
-        DRAGONS_BREATH: lingering_water
-        RABBIT_FOOT: mundane
-        BLAZE_POWDER: mundane
-        SPIDER_EYE: mundane
-        GHAST_TEAR: mundane
-        SPECKLED_MEON: mundane
-        SUGAR: mundane
-        NETHER_STALK: awkward
-        GLOWSTONE_DUST: think
-        FERMENTED_SPIDER_EYE: weakness
-        REDSTONE: mundane
-        MAGMA_CREAM: mundane
-mundane:
+      SULPHUR: splash_water
+      DRAGONS_BREATH: lingering_water
+      RABBIT_FOOT: mundane
+      BLAZE_POWDER: mundane
+      SPIDER_EYE: mundane
+      GHAST_TEAR: mundane
+      SPECKLED_MEON: mundane
+      SUGAR: mundane
+      NETHER_STALK: awkward
+      GLOWSTONE_DUST: think
+      FERMENTED_SPIDER_EYE: weakness
+      REDSTONE: mundane
+      MAGMA_CREAM: mundane
+  mundane:
     type: mundane
     extended: false
     upgraded: false
     order: 1
     result:
-        SULPHUR: splash_mundane
-        DRAGONS_BREATH: lingering_mundane
-thick:
+      SULPHUR: splash_mundane
+      DRAGONS_BREATH: lingering_mundane
+
+
+  thick:
     type: thick
     extended: false
     upgraded: false
     order: 1
     result:
-        SULPHUR: splash_thick
-        DRAGONS_BREATH: lingering_thick
-awkward: 
+      SULPHUR: splash_thick
+      DRAGONS_BREATH: lingering_thick
+  awkward: 
     type: awkward
     extended: false
     upgraded: false
     order: 1
     result:
-        SULPHUR: splash_awkward
-        DRAGONS_BREATH: lingering_awkward
-        RABBIT_FOOT: jump
-        BLAZE_POWDER: strength
-        RAW_FISH: water_breathing
-        SPIDER_EYE: poison
-        GHAST_TEAR: regeneration
-        GOLDEN_CARROT: nightvision
+      SULPHUR: splash_awkward
+      DRAGONS_BREATH: lingering_awkward
+      RABBIT_FOOT: jump
+      BLAZE_POWDER: strength
+      RAW_FISH: water_breathing
+      SPIDER_EYE: poison
+      GHAST_TEAR: regeneration
+      GOLDEN_CARROT: nightvision
         SPECKLED_MELON: instant_heal
         SUGAR: speed
         MAGMA_CREAM: fireresist
-nightvision:
+  nightvision:
     type: night_vision
     extended: false
     upgraded: false
     order: 2
     result:
-        SULPHUR: splash_nightvision
-        DRAGONS_BREATH: lingering_nightvision
-        FERMENTED_SPIDER_EYE: invis
-        REDSTONE: nightvision_ext
-nightvision_ext:
+      SULPHUR: splash_nightvision
+      DRAGONS_BREATH: lingering_nightvision
+      FERMENTED_SPIDER_EYE: invis
+      REDSTONE: nightvision_ext
+  nightvision_ext:
     type: night_vision
     extended: true
     upgraded: false
     order: 3
     result:
-        SULPHUR: splash_nightvision_ext
-        DRAGONS_BREATH: lingering_nightvision_ext
-        FERMENTED_SPIDER_EYE: invis_ext
-invis:
+      SULPHUR: splash_nightvision_ext
+      DRAGONS_BREATH: lingering_nightvision_ext
+      FERMENTED_SPIDER_EYE: invis_ext
+  invis:
     type: invisibility
     extended: false
     upgraded: false
     order: 2
     result:
-        SULPHUR: splash_invis
-        DRAGONS_BREATH: lingering_invis
-        REDSTONE: invis_ext
-invis_ext:
+      SULPHUR: splash_invis
+      DRAGONS_BREATH: lingering_invis
+      REDSTONE: invis_ext
+  invis_ext:
     type: invisibility
     extended: true
     upgraded: false
     order: 3
     result: 
-        SULPHUR: splash_invis_ext
-        DRAGONS_BREATH: lingering_invis_ext
-jump:
+      SULPHUR: splash_invis_ext
+      DRAGONS_BREATH: lingering_invis_ext
+  jump:
     type: jump
     extended: false
     upgraded: false
     order: 2
     result:
-        SULPHUR: splash_jump
-        DRAGONS_BREATH: lingering_jump
-        GLOWSTONE_DUST: jump_upg
-        REDSTONE: jump_ext
-        FERMENTED_SPIDER_EYE: slowness
-jump_ext:
+      SULPHUR: splash_jump
+      DRAGONS_BREATH: lingering_jump
+      GLOWSTONE_DUST: jump_upg
+      REDSTONE: jump_ext
+      FERMENTED_SPIDER_EYE: slowness
+  jump_ext:
     type: jump
     extended: true
     upgraded: false
     order: 3
     result:
-        SULPHUR: splash_jump_ext
-        DRAGONS_BREATH: lingering_jump_ext
-        FERMENTED_SPIDER_EYE: slowness_ext
-jump_upg:
+      SULPHUR: splash_jump_ext
+      DRAGONS_BREATH: lingering_jump_ext
+      FERMENTED_SPIDER_EYE: slowness_ext
+  jump_upg:
     type: jump
     extended: false
     upgraded: true
     order: 3
     result:
-        SULPHUR: splash_jump_upg
-        DRAGONS_BREATH: lingering_jump_upg
-fireresist:
+      SULPHUR: splash_jump_upg
+      DRAGONS_BREATH: lingering_jump_upg
+  fireresist:
     type: fire_resistance
     extended: false
     upgraded: false
     order: 2
     result:
-        SULPHUR: splash_fireresist
-        DRAGONS_BREATH: lingering_fireresist
-        REDSTONE: fireresist_ext
-fireresist_ext:
+      SULPHUR: splash_fireresist
+      DRAGONS_BREATH: lingering_fireresist
+      REDSTONE: fireresist_ext
+  fireresist_ext:
     type: fire_resistance
     extended: true
     upgraded: false
     order: 3
     result:
-        SULPHUR: splash_fireresist_ext
-        DRAGONS_BREATH: lingering_fireresist_ext
-speed:
+      SULPHUR: splash_fireresist_ext
+      DRAGONS_BREATH: lingering_fireresist_ext
+  speed:
     type: speed
     extended: false
     upgraded: false
     order: 2
     result:
-        SULPHUR: splash_speed
-        DRAGONS_BREATH: lingering_speed
-        FERMENTED_SPIDER_EYE: slowness
-        REDSTONE: speed_ext
-        GLOWSTONE_DUST: speed_upg
+      SULPHUR: splash_speed
+      DRAGONS_BREATH: lingering_speed
+      FERMENTED_SPIDER_EYE: slowness
+      REDSTONE: speed_ext
+      GLOWSTONE_DUST: speed_upg
+
+
 speed_ext:
     type: speed
     extended: true
