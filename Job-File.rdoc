@@ -1,0 +1,138 @@
+# Job File example
+
+
+basepay: 3.0
+exp: 5
+craft:
+  pays: true
+  hide: false
+  tier1: stone_axe stone_spade stone_hoe stone_pickaxe
+  tier2: gold_axe gold_spade gold_hoe gold_pickaxe
+  tier3: iron_axe iron_spade iron_hoe iron_pickaxe compass
+  tier4: diamond_axe diamond_spade diamond_hoe diamond_pickaxe
+repair: 
+  pays: true
+  hide: false
+  tier1: stone_axe stone_spade stone_hoe stone_pickaxe
+  tier2: gold_axe iron_axe gold_spade iron_spade gold_hoe iron_hoe gold_pickaxe iron_pickaxe
+  tier3: diamond_axe diamond_spade diamond_hoe diamond_pickaxe
+
+## New in Job file. Currently you must add and configure it over the file and reload jobs.
+
+job-info-zone: #Add Zone to get the message on enter this region.
+  region:
+    world: 'welcome'
+    pos1:
+      x: 1
+      y: 62
+      z: -7
+    pos2:
+      x: 3
+      y: 66
+      z: -10
+  message: 'This is my Test|Message with|3 Chat lines.'
+  spigot-message:
+    1: #Create a blank Line on start.
+      message: ' ' 
+      break: true
+    2: #As example follow here the job name
+      message: '&e&l&oJobname'
+      break: true
+    3: #Add a blank Line between jobname and job description
+      message: ' '
+      break: true
+    4: # This is the job description
+      message: '&3This is a example job description.'
+      break: true
+    5: # one of 2 blank lines
+      message: ' '
+      break: true
+    6: # two of 2 blank lines
+      message: ' '
+      break: true
+    7: # Add a bit space on begin of the next line
+      message: '   '
+      break: false
+    8: # Add a join button to join the job
+      message: '&f[&aJoin&f]'
+      hover-type: 'text'
+      hover-msg: '&eThis is the example hover message of the join button.'
+      click-type: 'run_command'
+      click-msg: '/jobs join example'
+      break: false
+    9: # Add next space between buttons.
+      message: '   '
+      break: false
+    10: # Add a button to click for more info about the job.
+      message: '&f[&eMore Info&f]'
+      hover-type: 'text'
+      hover-msg: '&eAll Information to the job.'
+      click-type: 'run_command'
+      click-msg: '/jobs info example'
+      break: false
+    11: # Add next space between buttons.
+      message: '   '
+      break: false
+    12: # Add Leave button
+      message: '&f[&cLeave&f]'
+      hover-type: 'text'
+      hover-msg: '&eLeave the example job.'
+      click-type: 'run_command'
+      click-msg: '/jobs leave example'
+      break: true
+    13: # As last we add a blank line.
+      message: ' '
+      break: false
+entity-sign:
+  spigot-message:
+    1: #Create a blank Line on start.
+      message: ' ' 
+      break: true
+    2: #As example follow here the job name
+      message: '&e&l&oJobname'
+      break: true
+    3: #Add a blank Line between jobname and job description
+      message: ' '
+      break: true
+    4: # This is the job description
+      message: '&3This is a example job description.'
+      break: true
+    5: # one of 2 blank lines
+      message: ' '
+      break: true
+    6: # two of 2 blank lines
+      message: ' '
+      break: true
+    7: # Add a bit space on begin of the next line
+      message: '   '
+      break: false
+    8: # Add a join button to join the job
+      message: '&f[&aJoin&f]'
+      hover-type: 'text'
+      hover-msg: '&eThis is the example hover message of the join button.'
+      click-type: 'run_command'
+      click-msg: '/jobs join example'
+      break: false
+    9: # Add next space between buttons.
+      message: '   '
+      break: false
+    10: # Add a button to click for more info about the job.
+      message: '&f[&eMore Info&f]'
+      hover-type: 'text'
+      hover-msg: '&eAll Information to the job.'
+      click-type: 'run_command'
+      click-msg: '/jobs info example'
+      break: false
+    11: # Add next space between buttons.
+      message: '   '
+      break: false
+    12: # Add Leave button
+      message: '&f[&cLeave&f]'
+      hover-type: 'text'
+      hover-msg: '&eLeave the example job.'
+      click-type: 'run_command'
+      click-msg: '/jobs leave example'
+      break: true
+    13: # As last we add a blank line.
+      message: ' '
+      break: false
