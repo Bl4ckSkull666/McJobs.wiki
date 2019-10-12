@@ -1,21 +1,21 @@
 # Job File example
 
 
-basepay: 3.0
-exp: 5
-craft:
-  pays: true
-  hide: false
-  tier1: stone_axe stone_spade stone_hoe stone_pickaxe
-  tier2: gold_axe gold_spade gold_hoe gold_pickaxe
-  tier3: iron_axe iron_spade iron_hoe iron_pickaxe compass
-  tier4: diamond_axe diamond_spade diamond_hoe diamond_pickaxe
-repair: 
-  pays: true
-  hide: false
-  tier1: stone_axe stone_spade stone_hoe stone_pickaxe
-  tier2: gold_axe iron_axe gold_spade iron_spade gold_hoe iron_hoe gold_pickaxe iron_pickaxe
-  tier3: diamond_axe diamond_spade diamond_hoe diamond_pickaxe
+  basepay: 3.0
+  exp: 5
+  craft:
+    pays: true
+    hide: false
+    tier1: stone_axe stone_spade stone_hoe stone_pickaxe
+    tier2: gold_axe gold_spade gold_hoe gold_pickaxe
+    tier3: iron_axe iron_spade iron_hoe iron_pickaxe compass
+    tier4: diamond_axe diamond_spade diamond_hoe diamond_pickaxe
+  repair: 
+    pays: true
+    hide: false
+    tier1: stone_axe stone_spade stone_hoe stone_pickaxe
+    tier2: gold_axe iron_axe gold_spade iron_spade gold_hoe iron_hoe gold_pickaxe iron_pickaxe
+    tier3: diamond_axe diamond_spade diamond_hoe diamond_pickaxe
 
 ## New in Job file. Currently you must add and configure it over the file and reload jobs.
 
