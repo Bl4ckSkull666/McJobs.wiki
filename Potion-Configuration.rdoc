@@ -1,12 +1,12 @@
-# Building of the Potion list for Jobs:
+* Building of the Potion list for Jobs:
 
-  `POTION_NAME_IN_JOBS_TIER_LIST:
+  POTION_NAME_IN_JOBS_TIER_LIST:
     type: THE_TYPE_OF_POTION ( [all PotionType's you can see here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html) )
     extended: true/false <--- Is the Potion extended? true = yes / false = no
     upgraded: true/false <--- Is the Potion upgraded? true = yes / false = no
     order: NUMBER <--- This means the brewing order. Water is 0, next is 1 and again. How more Ingredients it have, so higher is the order.
     result:
-      NEXT_INGREDIENT_TO_EXTEND_OR_UPGRADE: POTION_NAME_FROM_JOBS_TIER_LIST`
+      NEXT_INGREDIENT_TO_EXTEND_OR_UPGRADE: POTION_NAME_FROM_JOBS_TIER_LIST
  
 
  
