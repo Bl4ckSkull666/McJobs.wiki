@@ -1,19 +1,19 @@
-mcjobs.jobs.all:
-  description: Allows the player to use all user jobs commands.
-  default: false
-  children:
-    mcjobs.jobs.join: true
-    mcjobs.jobs.leave: true
-    mcjobs.jobs.list: true
-    mcjobs.jobs.info: true
+> mcjobs.jobs.all:
+>   description: Allows the player to use all user jobs commands.
+>   default: false
+>   children:
+>     mcjobs.jobs.join: true
+>     mcjobs.jobs.leave: true
+>     mcjobs.jobs.list: true
+>     mcjobs.jobs.info: true
 
-mcjobs.admin:
-  description: Allows the use of the /jadm command.
-  default: op
+> mcjobs.admin:
+>   description: Allows the use of the /jadm command.
+>   default: op
 
-mcjobs.admin.leavedefault:
-  description: Allows a player to leave a default job.
-  default: op
+> mcjobs.admin.leavedefault:
+>   description: Allows a player to leave a default job.
+>   default: op
 
 mcjobs.admin.defaults:
   description: Allows the use of /jadm defaults to restore config.yml.
