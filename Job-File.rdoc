@@ -1,4 +1,4 @@
-# Job File example
+= Job File example
 
 
   basepay: 3.0
@@ -17,7 +17,9 @@
     tier2: gold_axe iron_axe gold_spade iron_spade gold_hoe iron_hoe gold_pickaxe iron_pickaxe
     tier3: diamond_axe diamond_spade diamond_hoe diamond_pickaxe
 
-## New in Job file. Currently you must add and configure it over the file and reload jobs.
+
+
+== New in Job file. Currently you must add and configure it over the file and reload jobs.
 
   job-info-zone: #Add Zone to get the message on enter this region.
     region:
