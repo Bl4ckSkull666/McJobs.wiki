@@ -62,6 +62,10 @@ The [] are only placeholders in the command example's
 * Define a region where comes a chat message by player enter this region. Need WorldEdit selection.
 
 
+### /jadm (rmsg/nmsg) view
+* View you the messages in chat.
+
+
 ## ONLY for Spigot Messages
 * rmsg = Region Message | nmsg = NPC Message
 
@@ -95,3 +99,17 @@ The [] are only placeholders in the command example's
 
 ### /jadm (rmsg/nmsg) save
 * Saves the open Message Builder to the on begin given job. 
+
+
+## ONLY for Non-Spigot servers
+
+### /jadm (rmsg/nmsg) addtext [Jobname] [Text]
+* Add a Text to Jobname for Region or NPC Talk
+
+
+### /jadm (rmsg/nmsg) newline [Jobname]
+* Create a new Line on Message
+
+
+### /jadm (rmsg/nmsg) removeline [Jobname]
+* Remove the Line from message
