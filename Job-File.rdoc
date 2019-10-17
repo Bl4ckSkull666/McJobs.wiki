@@ -20,15 +20,15 @@
 Now you can add more than 5 tier. You can use List or String in tier.
 
 === Following Groups are available:
-* ((*break*)) / ((*place*)) / ((*craft*)) & ((*repair*)) require Materials
+* *break* / *place* / *craft* & *repair* require Materials
 ( https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html )
-* ((*defeat*)) & ((*fishing*)) require EntityType
+* *defeat* & *fishing* require EntityType
 ( https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html )
-* ((*potion*)) require PotionTypeAdv
-* ((*enchant*)) require EnchantTypeAdv
-* ((*shear*)) require DyeColor Name 
+* *potion* require PotionTypeAdv
+* *enchant* require EnchantTypeAdv
+* *shear* require DyeColor Name 
 ( https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html )
-* ((*pvp*)) require a single number ( amount of kill the same player ) 
+* *pvp* require a single number ( amount of kill the same player ) 
 
 
 == New in Job file. Currently you must add and configure it over the file and reload jobs.
