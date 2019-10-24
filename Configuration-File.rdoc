@@ -34,20 +34,19 @@
 
   advanced:
     language: en        # Default language in use
-    usePerms: false     # Use permissions for allowed worlds & jobs.
-    multiWorld: false   
-    payment_type: money
+    usePerms: false     # Use permissions for allowed jobs.
+    multiWorld: false   # Needs permission for every world is that true
+    payment_type: money # you can use money , xp or both for paying thwe jobs
     payment_mod: vault
-    log_mod: none
     pay_scale: 1
     xp_modifier: 10
-    pay_spawners: false
-    spawn_distance: 8
+    pay_spawners: false # Allow or Deny Soldiers earn money by kill creatures from spawner 
+    spawn_distance: 8   # Minimum to next spawner for paying soldiers.
     nopitch: false
     prune: false
-    version: 3800
+    version: 3800       # Please dont touch this. It will break your mcjobs.
   
-  materials:
+  materials:            # This are materials there are used inside McJobs. It's configurable for more flexibility.
     mob_spawner: SPAWNER
     diode_block_off: REPEATER
     redstone_torch_off: REDSTONE_TORCH
