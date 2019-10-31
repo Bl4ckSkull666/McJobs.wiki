@@ -18,7 +18,7 @@ The [] are only placeholders in the command example's
 * Set given job to Level x of Player
 
 
-## /jadm removelevel [Playername] [Jobname] [Level Amount]
+## /jadm remlevel [Playername] [Jobname] [Level Amount]
 * Removes x level from Players job if player have the job.
 
 
@@ -30,7 +30,7 @@ The [] are only placeholders in the command example's
 * Set given job to x Experience points
 
 
-## /jadm removeexp [Playername] [Jobname] [Exp Amount]
+## /jadm remexp [Playername] [Jobname] [Exp Amount]
 * Removes x experience from Players job if player have the job.
 
 
@@ -66,10 +66,10 @@ The [] are only placeholders in the command example's
 * View you the messages in chat.
 
 
-## ONLY for Spigot Messages
+## ONLY for Spigot/WorldEdit used servers
 * rmsg = Region Message | nmsg = NPC Message
 
-## /jadm (rmsg/nmsg) begin [jobname]
+## /jadm (rmsg/nmsg) begin [jobname] [optional:language]
 * Start the Message Builder for Jobname.
 
 
@@ -77,12 +77,12 @@ The [] are only placeholders in the command example's
 * Create a new message without new line
 
 
-### /jadm (rmsg/nmsg) hover [Type] [Text]
-* Add a Hover Text to the last **add** message. Types are ACHIVEMENT/ENTITY/ITEM/TEXT. Default is Text.
+### /jadm (rmsg/nmsg) hover [Text]
+* Add a Hover Text to the last **add** message. 
 
 
 ### /jadm (rmsg/nmsg) click [Type] [Action]
-* Add a clickable option to the last **add* message. Types are CHANGE_PAGE/OPEN_FILE/OPEN_URL/RUN_COMMAND/SUGGEST_COMMAND. Default is RUN_COMMAND.
+* Add a clickable option to the last **add** message. Types are CHANGE_PAGE/OPEN_FILE/OPEN_URL/RUN_COMMAND/SUGGEST_COMMAND. Default is RUN_COMMAND.
 
 
 ### /jadm (rmsg/nmsg) break
@@ -101,15 +101,11 @@ The [] are only placeholders in the command example's
 * Saves the open Message Builder to the on begin given job. 
 
 
-## ONLY for Non-Spigot servers
+## ONLY for Non-Spigot/WorldEdit used servers
 
-### /jadm (rmsg/nmsg) addtext [Jobname] [Text]
+### /jadm (rmsg/nmsg) set [Jobname] [optional:language] [Text]
 * Add a Text to Jobname for Region or NPC Talk
 
 
-### /jadm (rmsg/nmsg) newline [Jobname]
-* Create a new Line on Message
-
-
-### /jadm (rmsg/nmsg) removeline [Jobname]
-* Remove the Line from message
+### /jadm (rmsg/nmsg) delete [Jobname] [optional:language]
+* Remove the message
