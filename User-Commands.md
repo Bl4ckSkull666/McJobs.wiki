@@ -6,20 +6,23 @@
 ## /jobs list
 * View a list of all available jobs that can be learned.
 
-## /jobs jobname
+## /jobs [jobname]
 * List the Basic informations in the chat.
 
-## /jobs info jobname
+## /jobs info [jobname]
 * View the detailed informations of the job.
 
-## /jobs join jobname
+## /jobs join [jobname]
 * Learn the job to get money on do thing in the job
 
-## /jobs leave jobname
+## /jobs leave [jobname]
 * Leave the job, you can't more money with this job.
 
-## /jobs hide jobname
+## /jobs hide [jobname]
 * Hides all incoming single payments from job
 
-## /jobs show jobname
+## /jobs show [jobname]
+* Shows all imcoming single payments from job
+
+## /jobs language [language]
 * Shows all imcoming single payments from job
