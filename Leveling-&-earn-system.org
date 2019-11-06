@@ -43,9 +43,9 @@ The pay modifier formula is two linear formulas.
 *** If you are over level 20 it is:
 =y = 0.75 * (0.0085x + 2) * z=
 
-* y is the pay modifier and x is your current level.
-* x is your current level
-* z is the pay_scale in the config.yml file.
+- y is the pay modifier and x is your current level.
+- x is your current level
+- z is the pay_scale in the config.yml file.
 
 ** How do ranks work?
 Inside the config.yml is a rank section. When you level up the mod checks to see if you have earned a new rank. Since this is setup by server admins they can have as many or as few ranks as they want. With the current default settings it should be impossible to hit all the ranks.
