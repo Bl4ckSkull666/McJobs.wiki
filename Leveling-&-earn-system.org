@@ -6,7 +6,7 @@ As you do actions that pay for your MC Jobs you'll gain experience points. This 
 ** How many levels are there?
 There is no level cap. Though the XP requirements are quadratic. 
 ***The formula is:
-=y = z * (2x² + 10x - 3)
+== y = z * (2x² + 10x - 3)
 Where y is the experience needed.
 Where z is the experience needed modifier that is the advanced section of the config file.
 Where x is the level that you currently are.=
