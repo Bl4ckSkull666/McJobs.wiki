@@ -7,7 +7,7 @@ As you do actions that pay for your MC Jobs you'll gain experience points. This 
 There is no level cap. Though the XP requirements are quadratic.  
   
 ## The formula is:  
-`y = z * (2x² + 10x - 3`
+    y = z * (2x² + 10x - 3
 Where y is the experience needed.
 Where z is the experience needed modifier that is the advanced section of the config file.
 Where x is the level that you currently are.   
@@ -36,9 +36,9 @@ The XP follows the tier levels multiplied by the exp modifier per job. So Tier 1
 ## How do the levels effect the jobs pay?
 The pay modifier formula is two linear formulas. 
 ### If you are less than or equal to level 20 it is:
-> y = 0.75 * 0.1x * z
+    y = 0.75 * 0.1x * z
 ### If you are over level 20 it is:
-> y = 0.75 * (0.0085x + 2) * z
+    y = 0.75 * (0.0085x + 2) * z
 
 * y is the pay modifier and x is your current level.
 * x is your current level
