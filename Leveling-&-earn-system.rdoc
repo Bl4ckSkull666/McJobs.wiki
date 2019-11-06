@@ -13,7 +13,7 @@ Where z is the experience needed modifier that is the advanced section of the co
 Where x is the level that you currently are.=
 
 === So a few of the levels have these values when z = 1:
-(({ Level 1 = 0 }))
+(( Level 1 = 0 ))  
 (({ Level 2 = 9 }))
 (({ Level 3 = 25 }))
 (({ Level 4 = 45 }))
