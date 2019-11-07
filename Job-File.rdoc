@@ -3,6 +3,9 @@
 
   basepay: 3.0
   exp: 5
+  show_every_time: false # Display every payment?
+  default: false # Set job as default job?
+  hide_in_scoreboard: false # Hide the job in scoreboards.
   craft:
     pays: true
     hide: false
