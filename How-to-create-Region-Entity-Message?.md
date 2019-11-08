@@ -3,10 +3,10 @@ Okay let us start.
 First look what you need, when you will be create a message for regions that comes in chat on player enter the defined region, then we use rmsg. Will you set a message for a clickable NPC, then use emsg as first parameter in the command.
 
 Our example message will be display on end:
-> Hey (playername),
-> you style look like a Miner.
-> Come and join the Miner Company now.
-> [Join the Miner Company] ( on click "/jobs join miner" / the hover will display "go down in the mine everyday blackman"
+- Hey (playername),
+- you style look like a Miner.
+- Come and join the Miner Company now.
+- [Join the Miner Company] ( on click "/jobs join miner" / the hover will display "go down in the mine everyday blackman"
 
 Ok now we will open a builder for job miner and langauge german and using region message. ( if you wish to create a message for your default language, don't add a langauge to command. )
 Type:
