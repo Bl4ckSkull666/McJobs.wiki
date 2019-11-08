@@ -1,12 +1,12 @@
 McJobs hooks since version 3.8.8 softdepend in the PlaceholderAPI
 
 ### The follow placeholders can be use:
-**%mcjobs_jobslist%** ➤ Display a list of all available jobs
-**%mcjobs_playerjobs%** ➤ Display all Jobs of the player in alphabetic order ( original name not display name )
-**%mcjobs_ranks%** ➤ List all Ranks of Player's Jobs in order by Job names.
-**%mcjobs_levels%** ➤ Same like rank but with the levels.
-**%mcjobs_(original jobname)_name%** ➤ Display the Jobname.
-**%mcjobs_(original jobname)_has%** ➤ Display the message in language file for "hooks.placeholderapi.has-job"
+**%mcjobs_jobslist%** ➤ Display a list of all available jobs  
+**%mcjobs_playerjobs%** ➤ Display all Jobs of the player in alphabetic order ( original name not display name )  
+**%mcjobs_ranks%** ➤ List all Ranks of Player's Jobs in order by Job names.  
+**%mcjobs_levels%** ➤ Same like rank but with the levels.  
+**%mcjobs_(original jobname)_name%** ➤ Display the Jobname.  
+**%mcjobs_(original jobname)_has%** ➤ Display the message in language file for "hooks.placeholderapi.has-job"  
 **%mcjobs_(original jobname)_rank%** ➤ Display Users Rank in the job.
 **%mcjobs_(original jobname)_level%** ➤ Display the Level of the job.
 **%mcjobs_(original jobname)_exp%** ➤ Display the Experience of the job.
