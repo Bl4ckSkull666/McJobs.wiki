@@ -1,4 +1,4 @@
-McJobs hooks since version 3.8.8 softdepend in the PlaceholderAPI
+McJobs hooks since version 3.8.8 softdepend in the PlaceholderAPI and you can use PlaceholderAPI variables in McJobs language files.
 
 *** The follow placeholders can be use:
 - *%mcjobs_jobslist%* ➤ Display a list of all available jobs  
