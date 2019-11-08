@@ -13,7 +13,7 @@ McJobs hooks since version 3.8.8 softdepend in the PlaceholderAPI and you can us
 - *%mcjobs_(original jobname)_exptolvlup%* ➤ Display the Experience that need the user to the next Level Up of the job 
 - *%mcjobs_(original jobname)_nextlvlexp%* ➤ Display the total Experience of the next Level.
 - *%mcjobs_(original jobname)_language%* ➤ Display the language that has the user set for mcjobs.
-- *%mcjobs_paycache%' ➤ Display the payment of the last past x minutes.
+- *%mcjobs_paycache%* ➤ Display the payment of the last past x minutes.
 
 When user don't have learn the job, it will display the message from language file on path "hooks.placeholderapi.no-job"
 
