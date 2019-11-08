@@ -39,9 +39,8 @@ Now let us add extra text on mouse over the button:
 As highlight , let us make it to a real button:
 > /jadm rmsg click run_command /jobs join %j
 
-But wait, a Info button in the same line will be cool.
+But wait, a Info button in the same line will be cool. This add us 10 spaces after the join button.
 > /jadm rmsg add [space][space][space][space][space][space][space][space][space][space]
-This add us 10 spaces after the join button.
 
 Now the info button please:
 > /jadm rmsg add &f[&aInfos about &e%j &f]
