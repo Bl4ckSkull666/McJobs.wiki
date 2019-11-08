@@ -9,5 +9,5 @@
 ### How to Create:
 1. Create a Sign, you can use all lines.
 1. Look at the Sign ( max 9 Blocks range )
-1. Type in Chat /jobs sign {jobname} {signtype} 
+1. Type in Chat /jadm sign {jobname} {signtype} 
 1. That's all. Everybody can now click on the sign. 
