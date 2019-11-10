@@ -1,4 +1,4 @@
-### There are 5 Types of Sign available currently.
+### There are 8 Types of Sign available currently.
 * join - run the command to join the job
 * leave - run the command to leave the job
 * info - run the /jobs info {jobname} command and display all job informations
