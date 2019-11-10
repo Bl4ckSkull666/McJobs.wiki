@@ -7,3 +7,4 @@ First place a sign, hold min. the last line free. The first empty line will be u
 
 Above the top sign that you must look later you can set a Player head or a frame. You can select it. But you can leave it too. But here comes the head of the first user with the most exp in the job.
 
+Now register the first sign on top as top sign --> [read more.....](https://github.com/Bl4ckSkull666/McJobs/wiki/Jobs-Signs)
