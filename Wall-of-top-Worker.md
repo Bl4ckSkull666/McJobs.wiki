@@ -1,4 +1,6 @@
-![Really big image :-D](https://download.craft-my-life.de/images/mcjobs/v.3.8.9/TopWallAndInfoSigns.jpg)
+[![A really big image.](https://download.craft-my-life.de/images/mcjobs/v.3.8.9/TopWallAndInfoSigns.jpg)](https://download.craft-my-life.de/images/mcjobs/v.3.8.9/TopWallAndInfoSigns.jpg)
+
+[Link to the really big image.](https://download.craft-my-life.de/images/mcjobs/v.3.8.9/TopWallAndInfoSigns.jpg)
 
 
 ## How to create a Wall?
