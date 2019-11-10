@@ -1,7 +1,5 @@
 [![A really big image.](https://download.craft-my-life.de/images/mcjobs/v389/TopWallAndInfoSigns_thumb.jpg)](https://download.craft-my-life.de/images/mcjobs/v389/TopWallAndInfoSigns.jpg)
 
-[Link to the really big image.](https://download.craft-my-life.de/images/mcjobs/v.3.8.9/TopWallAndInfoSigns.jpg)
-
 
 ## How to create a Wall?
 You decide how long the list is! 
