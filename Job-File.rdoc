@@ -34,7 +34,8 @@ Now you can add more than 5 tier. You can use List or String in tier.
 * *pvp* require a single number ( amount of kill the same player ) 
 
 
-== New in Job file. Creates by [How to create Region & Entity Message?](https://github.com/Bl4ckSkull666/McJobs/wiki/How-to-create-Region-&-Entity-Message%3F)
+== New in Job file. Creates by "How to create Region & Entity Message?"
+( https://github.com/Bl4ckSkull666/McJobs/wiki/How-to-create-Region-&-Entity-Message )
 
   job-info-zone: #Add Zone to get the message on enter this region.
     region:
