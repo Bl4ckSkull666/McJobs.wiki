@@ -15,3 +15,6 @@
 * [Job's](https://github.com/Bl4ckSkull666/McJobs/wiki/Job-File)
 * [Potion's](https://github.com/Bl4ckSkull666/McJobs/wiki/Potion-Configuration)
 * [Enchant's](https://github.com/Bl4ckSkull666/McJobs/wiki/Enchant-Configuration)
+
+### Hooks
+* [PlaceholderAPI](https://github.com/Bl4ckSkull666/McJobs/wiki/Softdepend:-PlaceholderAPI)
