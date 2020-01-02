@@ -58,36 +58,36 @@
     lava: LAVA 
     stationary_lava: LAVA
 
-scoreboard:           # Scoreboard configuration 
-  use: true           # use mcjobs scoreboard
-  update-interval: 30 # global update interval of the scoreboard.
-  template:           # template for every learned job in scoreboard.
-  - '&2%jobname &e%level &6%rank'
-  - '%placeholder&3%hasexp&f/&c%needexp'
-  - '%expbar %exppercent%'
-
-hooks:
-  placeholderapi:      # few options for hooking Plugin PlaceHolderAPI if you use it.
-    use: false
-    list-seperator: ', '
-    
-toplist:                # Configuration for the Wall of the Top ( Sign & Chat )
-  use: true             # Generate the top list data? 
-  update-interval: 1800 # Interval to update the data in seconds.
-  allow-top: true       # Allow command /mcjobs top [job]
-  use-sign: true        # Update Wall of Top Signs?
-  template: '&a%pos &3%name &4Lv.%level' # Line Template for Signs. Use %pos as Position, %name for Name ( will be cut automatic to make max length to 16 of the Line ) and %level for the Job Level
-
-statistic-sign:         # Configuration of User Statistic Sign
-  use: true 
-  template:
-    has:
-      1: ' &aMc &bStats '
-      2: '&3%job'
-      3: '&9Level &3%level'
-      4: '&9%rank'
-    not:
-      1: ' &aMc &bStats '
-      2: '&3%job'
-      3: '&c----------------'
-      4: '&c----------------'
+  scoreboard:           # Scoreboard configuration 
+    use: true           # use mcjobs scoreboard
+    update-interval: 30 # global update interval of the scoreboard.
+    template:           # template for every learned job in scoreboard.
+    - '&2%jobname &e%level &6%rank'
+    - '%placeholder&3%hasexp&f/&c%needexp'
+    - '%expbar %exppercent%'
+  
+  hooks:
+    placeholderapi:      # few options for hooking Plugin PlaceHolderAPI if you use it.
+      use: false
+      list-seperator: ', '
+  
+  toplist:                # Configuration for the Wall of the Top ( Sign & Chat )
+    use: true             # Generate the top list data? 
+    update-interval: 1800 # Interval to update the data in seconds.
+    allow-top: true       # Allow command /mcjobs top [job]
+    use-sign: true        # Update Wall of Top Signs?
+    template: '&a%pos &3%name &4Lv.%level' # Line Template for Signs. Use %pos as Position, %name for Name ( will be cut automatic to make max length to 16 of the Line ) and %level for the Job Level
+  
+  statistic-sign:         # Configuration of User Statistic Sign
+    use: true 
+    template:
+      has:
+        '1': ' &aMc &bStats '
+        '2': '&3%job'
+        '3': '&9Level &3%level'
+        '4': '&9%rank'
+      not:
+        '1': ' &aMc &bStats '
+        '2': '&3%job'
+        '3': '&c----------------'
+        '4': '&c----------------'
