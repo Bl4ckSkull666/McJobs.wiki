@@ -4,7 +4,7 @@
 
   timers:
     time_interval: 60    # Seconds to hold the Blocks in log file
-    rejoin_interval: 360 # How long must a player wait before he/she can rejoin a join after leave in 
+    rejoin_interval: 360 # How long must a player wait before he/she can rejoin a job after leave in 
     player_save: 15      # After how much changes in Player Job data the player data will be saved.
     show_interval: 5     # Minutes between the merit messages
     delete_cache: 180    #
