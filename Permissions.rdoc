@@ -66,3 +66,27 @@ mcjobs.world.all:
 mcjobs.paycreative:
   description: Pays a player even if they are in creative mode.
   default: false
+
+mcjobs.top:
+  description: Allows using toplist command.
+  default: true
+
+mcjobs.scoreboard:
+  description: Allows using scoreboard command.
+  default: true
+
+mcjobs.options.show:
+  description: Allow to switch between show and hide every job payment.
+  default: true
+
+mcjobs.options.hide:
+  description: Allow to switch between show and hide every job payment.
+  default: true
+
+mcjobs.options.hold:
+  description: Allows to hold the job exp.
+  default: true
+
+mcjobs.options.info:
+  description: Allow Users to view full details of the job.
+  default: true
