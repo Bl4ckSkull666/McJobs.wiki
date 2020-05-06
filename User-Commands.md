@@ -24,5 +24,19 @@
 ## /jobs show [jobname]
 * Shows all imcoming single payments from job
 
+## /jobs hold [jobname]
+* Disallow/Allow the job to level up and pay.
+
 ## /jobs language [language]
 * Shows all imcoming single payments from job
+
+## /jobs top [jobname]
+* View the Top Players in the job.
+
+## /jobs scoreboard [option*]
+* Shows all imcoming single payments from job
+
+# *Scoreboard options:
+* asc/desc for sort direction
+* job/level/rank/hasexp/needexp for Order by
+* none to hide the Scoreboard
