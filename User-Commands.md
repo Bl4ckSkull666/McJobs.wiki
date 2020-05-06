@@ -36,7 +36,7 @@
 ## /jobs scoreboard [option*]
 * Shows all imcoming single payments from job
 
-# *Scoreboard options:
+#### *Scoreboard options:
 * asc/desc for sort direction
 * job/level/rank/hasexp/needexp for Order by
 * none to hide the Scoreboard
