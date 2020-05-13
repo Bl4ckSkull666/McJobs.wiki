@@ -9,6 +9,7 @@
 * [Signs](https://github.com/Bl4ckSkull666/McJobs/wiki/Jobs-Signs)
 * [Wall of Top](https://github.com/Bl4ckSkull666/McJobs/wiki/Wall-of-top-Worker)
 * [Personal Signs](https://github.com/Bl4ckSkull666/McJobs/wiki/Jobs-Signs)
+* [Roll Play Gaming](https://github.com/Bl4ckSkull666/McJobs/wiki/Roll-Play-Gaming)
 
 ### Configurations
 * [Main](https://github.com/Bl4ckSkull666/McJobs/wiki/Configuration-File)
