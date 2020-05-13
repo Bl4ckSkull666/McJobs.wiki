@@ -8,6 +8,9 @@
     player_save: 15      # After how much changes in Player Job data the player data will be saved.
     show_interval: 5     # Minutes between the merit messages
     delete_cache: 180    #
+    reset-every: 86400   # Please Read the Automatic-Job-Leaver Site for more informations
+    reset-every:
+    - 6 dow,0 h,0 m,0 s  # https://github.com/Bl4ckSkull666/McJobs/wiki/Automatic-Job-Leaver
 
   max_jobs:              # Create different max learnable jobs per server group
     default: 4
@@ -45,6 +48,8 @@
     nopitch: false
     prune: false
     version: 3800       # Please dont touch this. It will break your mcjobs.
+    rpg-feature: false  # Disable/Enable RPG feature ( since 3.9.0 )
+    reset-jobs-on-leave: true  # Set Jobs data after leave to 0 or hold the job data?
   
   materials:            # This are materials there are used inside McJobs. It's configurable for more flexibility.
     mob_spawner: SPAWNER
@@ -65,6 +70,10 @@
     - '&2%jobname &e%level &6%rank'
     - '%placeholder&3%hasexp&f/&c%needexp'
     - '%expbar %exppercent%'
+    offtopic:
+    - '&6~~~~~~~~~~~~~~~~~'
+    - '&bBalance'
+    - '%placeholder&e%vault_balance_format% %vault_balance_currency_plural%'
   
   hooks:
     placeholderapi:      # few options for hooking Plugin PlaceHolderAPI if you use it.
