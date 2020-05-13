@@ -4,10 +4,10 @@ You are free to configure it by every x seconds or on specified second,minute,ho
 
 
 Some examples for the configuration:
-`"timers.reset-every: 86400" leave the jobs all 24 hours`
-`"timers.reset-every:`
-`- '6 dow,0 h,0 m,0 s'`
-`- '1 dow,6 h,0 m,0 s'" This leave the jobs on Saturday at 0 o'clock and Monday at 6 o'clock`
+"timers.reset-every: 86400" - leave the jobs all 24 hours
+"timers.reset-every:
+- '6 dow,0 h,0 m,0 s'
+- '1 dow,6 h,0 m,0 s'" - This leave the jobs on Saturday at 0 o'clock and Monday at 6 o'clock
 
     dow/dayofweek = Day of the Week ( Sunday 0 => Saturday 6 )
     d/day = Day of Month ( 1 - 31 is the number higher as the month has days, it set it to the last day of the month )
