@@ -6,6 +6,52 @@
   show_every_time: false # Display every payment?
   default: false # Set job as default job?
   hide_in_scoreboard: false # Hide the job in scoreboards.
+  max-players: -1 # Set a maximum of players that can join the job.
+  rpg:
+    craft:
+      0: # This is the level thats needed when rpg-feature is true in config.yml, this must be a list!
+      - stone_axe
+      - stone_spade
+      - stone_hoe
+      - stone_pickaxe
+      5:
+      - gold_axe
+      - gold_spade
+      - gold_hoe
+      - gold_pickaxe
+      15:
+      - iron_axe
+      - iron_spade
+      - iron_hoe
+      - iron_pickaxe
+      - compass
+      35:
+      - diamond_axe
+      - diamond_spade
+      - diamond_hoe
+      - diamond_pickaxe
+    repair:
+      0:
+      - stone_axe
+      - stone_spade
+      - stone_hoe
+      - stone_pickaxe
+      5:
+      - gold_axe
+      - gold_spade
+      - gold_hoe
+      - gold_pickaxe
+      15:
+      - iron_axe
+      - iron_spade
+      - iron_hoe
+      - iron_pickaxe
+      - compass
+      35:
+      - diamond_axe
+      - diamond_spade
+      - diamond_hoe
+      - diamond_pickaxe
   craft:
     pays: true
     hide: false
@@ -17,8 +63,9 @@
     pays: true
     hide: false
     1: stone_axe stone_spade stone_hoe stone_pickaxe
-    2: gold_axe iron_axe gold_spade iron_spade gold_hoe iron_hoe gold_pickaxe iron_pickaxe
-    3: diamond_axe diamond_spade diamond_hoe diamond_pickaxe
+    2: gold_axe gold_spade gold_hoe gold_pickaxe
+    3: iron_axe iron_spade iron_hoe iron_pickaxe compass
+    4: diamond_axe diamond_spade diamond_hoe diamond_pickaxe
 
 Now you can add more than 5 tier. You can use List or String in tier.
 
