@@ -70,9 +70,9 @@
 Now you can add more than 5 tier. You can use List or String in tier.
 
 === Following Groups are available:
-* *break* / *place* / *craft* / *repair* / *smelt* / *cook* & *fishing* require Materials
+* *break* / *place* / *craft* / *repair* / *smelt* / *cook* / *fishing* & *fill* ( Bucket only ) require Materials
 ( https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html )
-* *defeat* require EntityType
+* *defeat* & *breed* require EntityType
 ( https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html )
 * *potion* require PotionTypeAdv
 * *enchant* require EnchantTypeAdv
