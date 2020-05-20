@@ -11,6 +11,7 @@
     reset-every: 86400   # Please Read the Automatic-Job-Leaver Site for more informations
     reset-every:
     - 6 dow,0 h,0 m,0 s  # https://github.com/Bl4ckSkull666/McJobs/wiki/Automatic-Job-Leaver
+    milktime: 300        # Set the cooldown in seconds to allow milk cows
 
   max_jobs:              # Create different max learnable jobs per server group
     default: 4
