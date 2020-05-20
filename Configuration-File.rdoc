@@ -76,9 +76,11 @@
     - '%placeholder&e%vault_balance_format% %vault_balance_currency_plural%'
   
   hooks:
-    placeholderapi:      # few options for hooking Plugin PlaceHolderAPI if you use it.
+    placeholderapi:       # few options for hooking Plugin PlaceHolderAPI if you use it.
       use: false
       list-seperator: ', '
+    treefeller:
+      use: false          # Activate TreeFeller Hooking. TreeFeller plugin must be used to work.
   
   toplist:                # Configuration for the Wall of the Top ( Sign & Chat )
     use: true             # Generate the top list data? 
@@ -100,3 +102,38 @@
         '2': '&3%job'
         '3': '&c----------------'
         '4': '&c----------------'
+
+  farming-tool:
+    use: true
+    seed:
+      wheat:
+        wheat:
+          min: 1
+          max: 1
+        wheat_seeds:
+          min: 2
+          max: 4
+      carrots:
+        carrot:
+          min: 2
+          max: 5
+      potatoes:
+        potato:
+          min: 3
+          max: 5
+      melon_stem:
+        melon_seeds:
+          min: 1
+          max: 2
+      pumpkin_stem:
+        pumkin_stem:
+          min: 1
+          max: 2
+      nether_wart:
+        nether_wart:
+          min: 2
+          max: 4
+      cocoa:
+        cocoa_beans:
+          min: 3
+          max: 3
