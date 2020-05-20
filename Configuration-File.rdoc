@@ -104,16 +104,16 @@
         '3': '&c----------------'
         '4': '&c----------------'
 
-  farming-tool:
-    use: true
-    seed:
-      wheat:
-        wheat:
-          min: 1
-          max: 1
-        wheat_seeds:
-          min: 2
-          max: 4
+  farming-tool:          # 
+    use: true            # Set allow shear Left click on agable items like wheat,potatoes and more to earn it without reseed. Right click with shear tell users the stage.
+    seed:                # 
+      wheat:             # Break Block
+        wheat:           # drop item
+          min: 1         # minimum of drop
+          max: 1         # maximum of drop
+        wheat_seeds:     # drop item
+          min: 2         # minimum of drop
+          max: 4         # maximum of drop
       carrots:
         carrot:
           min: 2
