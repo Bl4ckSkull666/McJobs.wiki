@@ -13,6 +13,7 @@
 * [WorldEdit](https://worldedit.enginehub.org/en/latest/) 
 * [LogBlock](https://www.spigotmc.org/resources/logblock.67333/) | [GitHub](https://github.com/LogBlock/LogBlock)
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+* [TreeFeller](https://www.spigotmc.org/resources/thizzyz-tree-feller.64346/)
 
 # Database support
 * YAML
