@@ -39,7 +39,7 @@
 
 
 # Download last Build
-* [Last Official File](https://dev.bukkit.org/projects/mcjobs/files/latest)
+* [Last Official File](https://projects.bl4ckskull666.de/?project=mcjobs)
 
 
 ####################################################
